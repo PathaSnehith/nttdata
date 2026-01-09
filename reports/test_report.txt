@@ -1,0 +1,4 @@
+Test report placeholder
+======================
+
+No tests executed yet.
